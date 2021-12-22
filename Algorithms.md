@@ -59,7 +59,7 @@ The algorithm logic is based on the following:
 2) going through all of the nodes in the given list.
 3) creating an ArrayList that will present an optional sequence of the given nodes.
 4) adding the node to the optional ArrayList.
-5) sending the node to a help function (tspHelp) and it will return us the next node (from the given nodes) that we would like to move to.
+5) sending the node to a help function (rec) and it will return us the next node (from the given nodes) that we would like to move to.
 6) add the next node to the optional ArrayList.
 7) keep sending to tspHelp and finding the next node until we did it size of the given nodes list.
 8) going through the optional ArrayList, and calculating the shortest path dist in this list order.
