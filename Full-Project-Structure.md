@@ -1,4 +1,10 @@
-# Project structure
+# Interfaces Structure
+Interface name | description
+--- | ---
+DiGraph | Interface to present a directed weighted graph.
+GraphAlgo | Interface to present a directed weighted graph algorithms.
+
+# Classes Structure
 Class name | description
 --- | ---
 Point2D | present a location of graph node.
