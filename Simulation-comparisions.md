@@ -7,8 +7,8 @@ node size | edge size | build | isConnected | center | transpose | shortest path
 100,000 | 1,000,000 | 4.5 sec | 3.871 sec | - | 3.91 sec | 8.201 sec | 27.647 sec
 
 # Simulation of python results
-node size | edge size | build | isConnected | center | transpose
---- | --- | --- | --- | --- | ---
+node size | edge size | build | isConnected | center | transpose | shortest path | tsp
+--- | --- | --- | --- | --- | --- | --- | ---
 100 | 1,000 | 37 ms | 92 ms | 402 ms | 1.5 sec | 86 ms | 140 ms
 1,000| 9,000 | 62 ms | 157 ms | 24.888 sec | 94 ms | 142 ms | 1.16 sec
 10,000| 100,000 | 429 ms | 1.874 sec | 44.9 sec | 891 ms | 1.682 sec | 39.955 sec
