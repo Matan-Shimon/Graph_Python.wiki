@@ -13,4 +13,3 @@ node size | edge size | build | isConnected | center | transpose | shortest path
 1,000| 9,000 | 62 ms | 157 ms | 24.888 sec | 94 ms | 142 ms | 1.16 sec
 10,000| 100,000 | 429 ms | 1.874 sec | 2387 sec | 891 ms | 1.682 sec | 39.955 sec
 100,000| 1,000,000 | 9.715 sec | 47.637 sec | - | 23.27 sec | 70.782 sec | 243.847 sec
-
