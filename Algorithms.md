@@ -32,8 +32,18 @@ The algorithm logic is based on the following:
 6) after going through all of his edges, we will change the source tag to 1.
 7) by that, we will prevent from going back to a node that has already been "scanned".
 
-# Shortest Path Algorithm logic
+# Main Algorithm logic
 The algorithm logic is based on the following:
+1) while the program is running we always update our current pokemons.
+2) we will also update the src, dest and position for each agent.
+3) we will also update the pokemons that going to be eaten by a certain agent on the way, that means that if a certain agent has a path and on the way there's a pokemon, we will mark that pokemon as "eaten" too.
+4) we will run on the agent list, if the dest of current agent is -1, means that the agent has no mission.
+5) if it is, we will check if we already gavev him a mission (by looking at his current path).
+6) if the current agent path len is 0, means the agent has no mission, we will assign him a new mission by calling the "closest_pokemon"  function.
+7) the closest pokemon function calculates the closest pokemon (who's eaten attribute is different from True) by position and the pokemon value.
+
+# Shortest Path Algorithm logic
+The Shortest Path algorithm logic is based on the following:
 1) copying the graph and creating a list of NodeData.
 2) sending the source and dest nodes to the Shortest Path Distance Algorithm.
 2) if it won't return us -1, that means that there's a track between them.
@@ -43,26 +53,3 @@ The algorithm logic is based on the following:
 6) we will continue doing that until we will get to the source node.
 7) in the end, we will reverse the list.
 8) checking the weight of the dest node.
-
-# Center Algorithm logic
-The algorithm logic is based on the following:
-1) going through all of the graph nodes.
-2) for each node we will perform the Dijkstra Algorithm.
-3) find the maximum weight relative to all other nodes.
-4) going to the next node and doing the same.
-5) find the minimum of the maximum weights.
-6) the one node that gave us the minimum is the center of the graph.
-
-# TSP Algorithm logic
-The algorithm logic is based on the following:
-1) creating an ArrayList that will present the sequence of the given nodes that we will need to perform shortest path.
-2) going through all of the nodes in the given list.
-3) creating an ArrayList that will present an optional sequence of the given nodes.
-4) adding the node to the optional ArrayList.
-5) sending the node to a help function (rec) and it will return us the next node (from the given nodes) that we would like to move to.
-6) add the next node to the optional ArrayList.
-7) keep sending to tspHelp and finding the next node until we did it size of the given nodes list.
-8) going through the optional ArrayList, and calculating the shortest path dist in this list order.
-9) going to the next given node and doing the above.
-10) the minimum shortest path dist will be the final ArrayList.
-11) sending the final ArrayList to the Shortest Path algorithm and return this list.
